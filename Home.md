@@ -1,12 +1,17 @@
 # 华为平板C5（BZT-W09）科大定制系统破解方法
 本教程要求你有一定的动手能力。
 
+**破解平板会清空所有数据！**
+
+## Before Entering
+
+感谢[@xtuiflyzhkt](https://github.com/xtuiflyzhkt)。
+
 你需要准备以下工具：
 
 - 剪刀，或者镊子，实在没有的话回形针也能凑合，反正导电就行
 - 一张Micro SD卡，如果你不知道那是什么，按着这幅图去找一张
 - ![mirocsd](https://user-images.githubusercontent.com/74454693/166671135-48e70eef-7453-479a-a465-8b2ff6437f30.png)
-
 - 一块华为平板C5，对没错就是你要破解的那台
 - 一台电脑，最好是Windows，如果你不知道什么是Windows，建议找别人帮你破解平板
 
@@ -24,7 +29,12 @@
 是时候进行下一步了。
 
 ## Step 2: 安装软件
-打开你的电脑，从下面的两个网址下载两个压缩包并解压到合适的文件夹下，通常解压到桌面即可：
+打开你的电脑，下载一个软件并双击安装：
+- <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/HiSuite_11.0.0.610_OVE.exe>
+
+这个软件我相信不需要教程。
+
+再从下面的两个网址下载两个压缩包并解压到合适的文件夹下，通常解压到桌面即可：
 - <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/Huawei.drivers.testpoint.rar>
 - <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/PotatoNV-next-v2.2.1_2022.03-x86.zip>
 
@@ -42,11 +52,6 @@
 
 然后按确定  
 ![图片](https://user-images.githubusercontent.com/74454693/166672538-f9716e95-9541-4936-84db-c6fb059cd221.png)
-
-然后下载一个软件并双击安装：
-- <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/HiSuite_11.0.0.610_OVE.exe>
-
-这个软件我相信不需要教程。
 
 ## Step 3: 短接和解锁Bootloader
 打开这个文件夹  
@@ -70,9 +75,12 @@
 
 这是示例图片，实际显示可能不同。
 
-如果`Bootloader`下面显示的不是`Kirin 65x(A)`，请手动更改成`Kirin 65x(A)`。
+如果`Bootloader`下面显示
+![图片](https://user-images.githubusercontent.com/74454693/167281689-096d7978-1063-4c2a-8d6a-3af2e1948a77.png)
+的不是`Kirin 65x(A)`，请手动更改成`Kirin 65x(A)`。  
 
-接着按`Start!`，程序会运行，不超过一分钟，程序界面上的文本框里会显示出一串随机排列的字母数字，复制它。
+接着按`Start!`，程序会运行，不超过一分钟，程序界面上的文本框里会显示出一串随机排列的字母数字，复制它。  
+![图片](https://user-images.githubusercontent.com/74454693/167281702-ca8e1e3c-363f-471e-8a74-1a1ea1f88680.png)
 
 然后从下面的链接下载一个压缩包，也解压到桌面：
 - <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/bootloader_unlock.rar>
@@ -83,24 +91,22 @@
 选择`编辑`，把`UUUUUUUUUUUUU`改成刚刚你复制的一串字母数字，保存文件：  
 ![图片](https://user-images.githubusercontent.com/74454693/166674750-19ae9ba4-7850-4aa6-bcde-3a818f4350fd.png)
 
-接着双击运行`unlock.bat`，如果显示这样的内容，回到本步骤开头重来一遍，不过你要记住，程序重新生成的一串随机字母数字将会显示到文本框最底部，你要手动滚动到最下面。
-
-如果平板屏幕上显示这样的内容，那你就离成功不远了：  
+接着双击运行`unlock.bat`，如果平板屏幕上没有显示这样的内容，回到本步骤开头重来一遍，不过你要记住，程序重新生成的一串随机字母数字将会显示到文本框最底部，你要手动滚动到最下面。  
 ![图片](https://user-images.githubusercontent.com/74454693/166675152-51528e98-ff4e-452f-8308-0ea707341024.png)
 
-你需要用音量键调整，使`Yes`变成红色，然后按下电源键，平板会自动解锁Bootloader。
+你需要用音量键调整，使`Yes`变成红色，然后按下电源键，平板会自动解锁Bootloader，接着会重启并恢复出厂设置，但由于科大定制的系统阉割了部分功能，会提示恢复失败。
 
 然后我们就可以刷入TWRP了。 
 
 ## Step 4: 刷入TWRP
 
 拿出你的Micro SD卡，插上电脑，从下面这几个链接下载文件并复制到SD卡里，最好放在根目录上：
-- 文件暂缺
+- <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/swcy>
 
 然后把平板的SD卡槽用取卡针取出，把SD卡插入。
 
 接着，把USB线插入平板，从下面的链接下载一个压缩包并解压到电脑桌面上：
-- 文件暂缺
+- <https://github.com/sora-orz/unflytek/releases/download/v1.0.0/recovery_flash.rar>
 
 按住平板的音量减和电源按键，当平板振动重启时，松开电源键，看到屏幕上出现一个机器人时，松开音量减键。
 
@@ -112,4 +118,13 @@
 
 拔下平板上的USB线，按住音量加和电源键，当平板振动重启，松开电源键，看到屏幕上出现`奇兔刷机`LOGO时，松开音量加键。
 
-（待完成）
+将SD卡插入卡槽，然后挂载SD卡和system分区。  
+![图片](https://user-images.githubusercontent.com/74454693/167282313-e80cb671-433f-4eb7-b299-0e77d7162078.gif)
+
+接着进入`高级`>`终端命令`，输入`cd extern_sdcard`，此处有个小技巧，只输入`cd ex`然后按`tab`就能自动补全命令。  
+接着输入`./swcy`，命令会很快执行完成。  
+![图片](https://user-images.githubusercontent.com/74454693/167282542-2e7c6768-9c0b-4c81-87eb-33a756f40278.gif)
+
+回到主界面，重启到系统即可。
+
+至此破解完成！
